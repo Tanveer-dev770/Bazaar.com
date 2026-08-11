@@ -1,0 +1,5 @@
+*.log
+security-logs/*
+!security-logs/.gitkeep
+uploads/*
+!uploads/.gitkeep

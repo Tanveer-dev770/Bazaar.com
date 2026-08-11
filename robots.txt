@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /ajax/
+Disallow: /includes/
+Disallow: /config/
+Disallow: /uploads/
+Disallow: /cart.php
+Disallow: /checkout.php
+Disallow: /order-success.php
+Disallow: /login.php
+Disallow: /register.php
+Disallow: /forgot-password.php
+Disallow: /profile.php
+Disallow: /orders.php
+Disallow: /wishlist.php
+Disallow: /placeholder.php
+
+Sitemap: http://localhost/bazaar/sitemap.php
